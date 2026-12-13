@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta.title">HADARA Development — Building a Greater Tomorrow</title>
+  <meta name="description" data-i18n-attr="content:meta.description" content="HADARA Development — real estate development and construction in Damascus, Syria. Building a greater tomorrow.">
+  <link rel="icon" type="image/png" href="assets/hadara-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&family=Noto+Kufi+Arabic:wght@500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Reusable gold skyline motif (arches + towers from the brand card) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#f3d98b"/>
+        <stop offset=".45" stop-color="#c9a14a"/>
+        <stop offset="1" stop-color="#8a6a26"/>
+      </linearGradient>
+      <symbol id="skyline" viewBox="0 0 400 220">
+        <g fill="none" stroke="url(#gold)" stroke-linejoin="round">
+          <path d="M0 218 C 90 200, 200 120, 300 10" stroke-width="10"/>
+          <path d="M40 218 C 130 196, 230 128, 330 30" stroke-width="6"/>
+          <path d="M210 210 V110 L232 92 V210" stroke-width="6"/>
+          <path d="M248 210 V70 L272 50 V210" stroke-width="7"/>
+          <path d="M290 210 V40 L316 18 V210" stroke-width="8"/>
+          <path d="M334 210 V78 L356 60 V210" stroke-width="7"/>
+          <path d="M372 210 V112 L392 96 V210" stroke-width="6"/>
+          <path d="M190 214 H400" stroke-width="6"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="nav" id="top">
+    <a href="#top" class="nav__brand" data-i18n-attr="aria-label:nav.home" aria-label="HADARA Development — home">
+      <img src="assets/hadara-mark.png" alt="" width="500" height="342" class="nav__logo">
+      <span class="nav__name">HADARA</span>
+    </a>
+    <div class="nav__actions">
+      <button class="lang-toggle" type="button" data-lang-toggle lang="ar">العربية</button>
+      <button class="nav__toggle" type="button" data-i18n-attr="aria-label:nav.menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav__links" id="nav-links">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#approach" data-i18n="nav.approach">Approach</a>
+      <a href="#contact" class="btn btn--outline btn--sm" data-i18n="nav.contact">Contact us</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__frame" aria-hidden="true"></div>
+      <div class="hero__content">
+        <img class="hero__logo" src="assets/hadara-logo.png" width="900" height="756"
+             alt="HADARA Development — حضارة" >
+        <div class="hero__divider" aria-hidden="true"></div>
+        <div class="hero__copy">
+          <h1 data-i18n-html="hero.title">Building a<br>Greater Tomorrow</h1>
+          <p data-i18n="hero.text">Real estate development rooted in heritage and built for the future — crafting landmark residential and commercial spaces across Syria.</p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--gold" data-i18n="hero.cta1">Start a project</a>
+            <a href="#services" class="btn btn--outline" data-i18n="hero.cta2">Our services</a>
+          </div>
+        </div>
+      </div>
+      <svg class="hero__skyline" aria-hidden="true"><use href="#skyline"/></svg>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div>
+          <p class="eyebrow" data-i18n="about.eyebrow">About HADARA</p>
+          <h2 data-i18n="about.title">Civilization, built one landmark at a time</h2>
+        </div>
+        <div class="about__text">
+          <p data-i18n-html="about.p1"><em>Hadara</em> — حضارة — means <em>civilization</em>. It is the standard we hold every project to: buildings that honour the craftsmanship of the region, serve the people who live and work in them, and stand the test of time.</p>
+          <p data-i18n="about.p2">From first sketch to final handover, we bring together design, engineering and construction under one roof, so our clients get a single trusted partner and a result worthy of the name.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <p class="eyebrow eyebrow--center" data-i18n="services.eyebrow">What we do</p>
+        <h2 class="center" data-i18n="services.title">Our Services</h2>
+        <div class="cards">
+          <article class="card">
+            <svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 42V22L24 8l18 14v20H30V30H18v12z"/></svg>
+            <h3 data-i18n="services.s1.title">Residential Development</h3>
+            <p data-i18n="services.s1.text">Homes and residential complexes designed around comfort, light and community.</p>
+          </article>
+          <article class="card">
+            <svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 42V12l12-6v36M20 42V16l20 6v20M4 42h40M26 26h8M26 32h8M12 18h4M12 24h4M12 30h4"/></svg>
+            <h3 data-i18n="services.s2.title">Commercial Projects</h3>
+            <p data-i18n="services.s2.text">Offices, retail and mixed-use buildings that add lasting value to their surroundings.</p>
+          </article>
+          <article class="card">
+            <svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 40h32M12 40V20M36 40V20M6 20h36L24 8zM20 40v-9h8v9"/></svg>
+            <h3 data-i18n="services.s3.title">Design &amp; Construction</h3>
+            <p data-i18n="services.s3.text">Architecture, engineering and building delivered by one coordinated team.</p>
+          </article>
+          <article class="card">
+            <svg class="card__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 40h36M10 34l9-10 7 6 12-14M30 16h8v8"/></svg>
+            <h3 data-i18n="services.s4.title">Investment &amp; Management</h3>
+            <p data-i18n="services.s4.text">Feasibility, planning and project management that protect your investment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="section approach" id="approach">
+      <div class="container">
+        <p class="eyebrow eyebrow--center" data-i18n="approach.eyebrow">How we work</p>
+        <h2 class="center" data-i18n="approach.title">Our Approach</h2>
+        <ol class="steps">
+          <li><span>01</span><h3 data-i18n="approach.s1.title">Vision</h3><p data-i18n="approach.s1.text">We listen, study the site and shape a clear brief with you.</p></li>
+          <li><span>02</span><h3 data-i18n="approach.s2.title">Design</h3><p data-i18n="approach.s2.text">Our architects and engineers turn the brief into a buildable plan.</p></li>
+          <li><span>03</span><h3 data-i18n="approach.s3.title">Build</h3><p data-i18n="approach.s3.text">Quality materials, skilled crews and transparent progress reporting.</p></li>
+          <li><span>04</span><h3 data-i18n="approach.s4.title">Deliver</h3><p data-i18n="approach.s4.text">On-time handover, and support long after the keys change hands.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container contact__grid">
+        <div>
+          <p class="eyebrow" data-i18n="contact.eyebrow">Get in touch</p>
+          <h2 data-i18n="contact.title">Let’s build something lasting</h2>
+          <ul class="contact__list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+              <a href="tel:+963955123456" dir="ltr">+963 955 123 456</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <a href="mailto:info@hadara.com" dir="ltr">info@hadara.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+              <span data-i18n="contact.location">Damascus, Syria</span>
+            </li>
+          </ul>
+        </div>
+        <form class="form" id="contact-form">
+          <label><span data-i18n="form.name">Name</span><input type="text" name="name" required autocomplete="name"></label>
+          <label><span data-i18n="form.email">Email</span><input type="email" name="email" required autocomplete="email" dir="ltr"></label>
+          <label><span data-i18n="form.phone">Phone</span><input type="tel" name="phone" autocomplete="tel" dir="ltr"></label>
+          <label><span data-i18n="form.message">Message</span><textarea name="message" rows="4" required></textarea></label>
+          <button type="submit" class="btn btn--gold" data-i18n="form.submit">Send message</button>
+          <p class="form__note" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img src="assets/hadara-logo.png" alt="HADARA Development" width="900" height="756" class="footer__logo">
+      <p>&copy; <span id="year"></span> <span data-i18n="footer.rights">HADARA Development. All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
