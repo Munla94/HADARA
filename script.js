@@ -73,8 +73,13 @@ document.getElementById('contact-form').addEventListener('submit', (e) => {
   const f = e.target;
   const v = (n) => f.elements.namedItem(n).value.trim();
   const body = `${t('form.name')}: ${v('name')}\n${t('form.email')}: ${v('email')}\n${t('form.phone')}: ${v('phone')}\n\n${v('message')}`;
-  window.location.href = `mailto:info@hadara.com?subject=${encodeURIComponent(t('form.subject') + v('name'))}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:Hashemalshawaf@gmail.com?subject=${encodeURIComponent(t('form.subject') + v('name'))}&body=${encodeURIComponent(body)}`;
   f.querySelector('.form__note').textContent = t('form.opening');
+});
+
+// WhatsApp chat opens with a short greeting in the current language
+document.querySelector('[data-whatsapp]').addEventListener('click', (e) => {
+  e.currentTarget.href = `https://wa.me/963992264455?text=${encodeURIComponent(t('contact.whatsappText'))}`;
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();

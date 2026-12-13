@@ -190,6 +190,12 @@ p { margin: 0 0 1rem; color: var(--muted); }
 .contact__list svg { width: 22px; height: 22px; fill: var(--gold-500); color: var(--gold-500); flex: none; }
 .contact__list a { text-decoration: none; }
 .contact__list a:hover { color: var(--gold-300); }
+.btn--whatsapp {
+  display: inline-flex; align-items: center; gap: .7rem; margin-top: 2rem;
+  background: var(--gold-grad); color: var(--green-900);
+}
+.btn--whatsapp svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+.btn--whatsapp:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(201,161,74,.25); }
 
 .form {
   display: grid; gap: 1.1rem; padding: 2rem; border: 1px solid rgba(201,161,74,.35); border-radius: var(--radius);
