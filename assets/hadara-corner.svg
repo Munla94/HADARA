@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="HADARA gold arches and towers">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e3a1"/>
+      <stop offset=".3" stop-color="#d9b45e"/>
+      <stop offset=".55" stop-color="#b38a35"/>
+      <stop offset=".8" stop-color="#e2c172"/>
+      <stop offset="1" stop-color="#9a7629"/>
+    </linearGradient>
+    <linearGradient id="gv" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3d98b"/>
+      <stop offset=".5" stop-color="#c9a14a"/>
+      <stop offset="1" stop-color="#8a6a26"/>
+    </linearGradient>
+    <pattern id="brick" width="36" height="16" patternUnits="userSpaceOnUse">
+      <rect width="36" height="16" fill="#4a3a1b"/>
+      <path d="M0 .5H36M0 8.5H36M.5 0V8M18.5 8V16" stroke="#2a200d" stroke-width="1.4" fill="none"/>
+      <path d="M1 1.5H17M19 9.5H35" stroke="#7a6332" stroke-width=".8" opacity=".6"/>
+    </pattern>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".05"/>
+    </linearGradient>
+    <filter id="emboss" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="2" dy="4" stdDeviation="2.5" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+    <clipPath id="panel"><path d="M200.0 415.0 C250.0 375.0, 300.0 340.0, 381.1 294.0 C475.4 233.5, 560.8 146.0, 635.0 20.0 L635.0 415.0 Z"/></clipPath>
+  </defs>
+
+  <!-- brick panel behind the towers -->
+  <g clip-path="url(#panel)">
+    <rect width="640" height="420" fill="url(#brick)"/>
+    <rect width="640" height="420" fill="url(#shade)"/>
+  </g>
+
+  <g filter="url(#emboss)">
+    <!-- towers: gold outlines with green window cut-outs -->
+    <path d="M352 410.0 V349.6 L404 331.6 V410.0 Z" fill="url(#gv)"/>
+    <path d="M362 410.0 V356.2 L373.0 352.4 V410.0 Z" fill="#132519"/>
+    <path d="M383.0 410.0 V348.9 L394 345.1 V410.0 Z" fill="#132519"/>
+    <path d="M414 410.0 V291.5 L470 309.5 V410.0 Z" fill="url(#gv)"/>
+    <path d="M424 410.0 V304.7 L437.0 308.9 V410.0 Z" fill="#132519"/>
+    <path d="M447.0 410.0 V312.1 L460 316.3 V410.0 Z" fill="#132519"/>
+    <path d="M480 410.0 V255.0 L536 237.0 V410.0 Z" fill="url(#gv)"/>
+    <path d="M490 410.0 V261.8 L503.0 257.6 V410.0 Z" fill="#132519"/>
+    <path d="M513.0 410.0 V254.4 L526 250.2 V410.0 Z" fill="#132519"/>
+    <path d="M546 410.0 V167.2 L604 185.2 V410.0 Z" fill="url(#gv)"/>
+    <path d="M556 410.0 V180.3 L570.0 184.6 V410.0 Z" fill="#132519"/>
+    <path d="M580.0 410.0 V187.7 L594 192.1 V410.0 Z" fill="#132519"/>
+
+    <!-- sweeping arcs -->
+    <path d="M0.0 415.0 C250.0 390.0, 470.0 300.0, 635.0 20.0" fill="none" stroke="url(#g)" stroke-width="20" stroke-linecap="butt"/>
+    <path d="M200.0 415.0 C250.0 375.0, 300.0 340.0, 381.1 294.0" fill="none" stroke="url(#g)" stroke-width="14" stroke-linecap="butt"/>
+    <!-- frame bands along the right and bottom edges -->
+    <path d="M635.0 10 V415.0 H0" fill="none" stroke="url(#gv)" stroke-width="10"/>
+  </g>
+  <!-- thin highlights for a polished-metal edge -->
+  <path d="M-1.0 408.0 C249.0 383.0, 469.0 293.0, 634.0 13.0" fill="none" stroke="#fff3c4" stroke-width="1.2" opacity=".55"/>
+  <path d="M199.0 410.0 C249.0 370.0, 299.0 335.0, 380.1 289.0" fill="none" stroke="#fff3c4" stroke-width="1" opacity=".45"/>
+</svg>
